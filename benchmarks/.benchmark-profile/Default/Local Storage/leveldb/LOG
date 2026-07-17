@@ -1,0 +1,8 @@
+2026/07/10-20:01:44.216 7d8c Creating DB C:\Users\VAJONEZFOGLALT\Documents\Atlas\benchmarks\.benchmark-profile\Default\Local Storage\leveldb since it was missing.
+2026/07/10-20:01:44.321 7d8c Reusing MANIFEST C:\Users\VAJONEZFOGLALT\Documents\Atlas\benchmarks\.benchmark-profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/07/10-20:03:20.355 8274 Level-0 table #5: started
+2026/07/10-20:03:20.364 8274 Level-0 table #5: 38424 bytes OK
+2026/07/10-20:03:20.370 8274 Delete type=0 #3
+2026/07/10-20:03:21.816 8274 Level-0 table #7: started
+2026/07/10-20:03:21.825 8274 Level-0 table #7: 94391 bytes OK
+2026/07/10-20:03:21.831 8274 Delete type=0 #4

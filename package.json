@@ -1,0 +1,49 @@
+{
+  "name": "atlas-monorepo",
+  "version": "0.9.0-beta1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "internal/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @atlas/extension",
+    "build": "npm run build -w @atlas/extension",
+    "build:firefox": "npm run build:firefox -w @atlas/extension",
+    "typecheck": "tsc -b",
+    "lint": "eslint packages/ --ext .ts,.tsx --ignore-pattern '**/dist' --ignore-pattern '**/node_modules'",
+    "lint:fix": "eslint packages/ --ext .ts,.tsx --fix --ignore-pattern '**/dist' --ignore-pattern '**/node_modules'",
+    "format": "prettier --write \"packages/**/*.{ts,tsx,css}\"",
+    "format:check": "prettier --check \"packages/**/*.{ts,tsx,css}\"",
+    "clean": "npm run clean -w @atlas/extension",
+    "benchmark": "npx tsx benchmarks/index.ts",
+    "benchmark:report": "npx tsx benchmarks/index.ts 2>&1 | tee benchmark-output.log"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.280",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@typescript-eslint/eslint-plugin": "^8.15.0",
+    "@typescript-eslint/parser": "^8.15.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "playwright": "^1.61.1",
+    "postcss": "^8.4.49",
+    "prettier": "^3.4.1",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11",
+    "vitest": "^4.1.10",
+    "zustand": "^5.0.1"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

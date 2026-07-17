@@ -1,0 +1,914 @@
+{
+  "timestamp": "2026-07-10T18:03:22.839Z",
+  "atlasVersion": "0.1.0",
+  "config": {
+    "sites": [
+      "https://adblock.turtlecute.org",
+      "https://www.youtube.com",
+      "https://www.reddit.com",
+      "https://x.com",
+      "https://www.cnn.com",
+      "https://www.fandom.com",
+      "https://www.forbes.com",
+      "https://www.nytimes.com",
+      "https://www.bbc.com",
+      "https://www.wikipedia.org"
+    ],
+    "headless": true
+  },
+  "results": [
+    {
+      "label": "Adblock Test",
+      "url": "https://adblock.turtlecute.org",
+      "category": "test",
+      "success": true,
+      "loadTimeMs": 8997,
+      "totalRequests": 177,
+      "blockedRequests": 63,
+      "allowedRequests": 66,
+      "failedRequests": 48,
+      "consoleErrors": [
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        }
+      ],
+      "blockedDomains": {
+        "pagead2.googlesyndication.com": 1,
+        "adservice.google.com": 1,
+        "pagead2.googleadservices.com": 1,
+        "afs.googlesyndication.com": 1,
+        "stats.g.doubleclick.net": 1,
+        "ad.doubleclick.net": 1,
+        "static.doubleclick.net": 1,
+        "m.doubleclick.net": 1,
+        "mediavisor.doubleclick.net": 1,
+        "ads30.adcolony.com": 1,
+        "adc3-launch.adcolony.com": 1,
+        "events3alt.adcolony.com": 1,
+        "wd.adcolony.com": 1,
+        "static.media.net": 1,
+        "media.net": 1,
+        "adservetx.media.net": 1,
+        "analytics.google.com": 1,
+        "google-analytics.com": 1,
+        "ssl.google-analytics.com": 1,
+        "adm.hotjar.com": 1,
+        "identify.hotjar.com": 1,
+        "insights.hotjar.com": 1,
+        "script.hotjar.com": 1,
+        "surveys.hotjar.com": 1,
+        "careers.hotjar.com": 1,
+        "mouseflow.com": 1,
+        "cdn.mouseflow.com": 1,
+        "o2.mouseflow.com": 1,
+        "gtm.mouseflow.com": 1,
+        "api.mouseflow.com": 1,
+        "tools.mouseflow.com": 1,
+        "cdn-test.mouseflow.com": 1,
+        "luckyorange.com": 1,
+        "api.luckyorange.com": 1,
+        "realtime.luckyorange.com": 1,
+        "cdn.luckyorange.com": 1,
+        "w1.luckyorange.com": 1,
+        "stats.wp.com": 1,
+        "pixel.facebook.com": 1,
+        "static.ads-twitter.com": 1,
+        "ads.linkedin.com": 1,
+        "log.pinterest.com": 1,
+        "trk.pinterest.com": 1,
+        "events.reddit.com": 1,
+        "events.redditmedia.com": 1,
+        "analytics.tiktok.com": 1,
+        "analytics-sg.tiktok.com": 1,
+        "ads.yahoo.com": 1,
+        "analytics.yahoo.com": 1,
+        "geo.yahoo.com": 1,
+        "extmaps-api.yandex.net": 1,
+        "api.ad.xiaomi.com": 1,
+        "sdkconfig.ad.xiaomi.com": 1,
+        "metrics.data.hicloud.com": 1,
+        "metrics2.data.hicloud.com": 1,
+        "logservice.hicloud.com": 1,
+        "logservice1.hicloud.com": 1,
+        "logbak.hicloud.com": 1,
+        "open.oneplus.net": 1,
+        "samsungads.com": 1,
+        "analytics-api.samsunghealthcn.com": 1,
+        "metrics.icloud.com": 1,
+        "metrics.mzstatic.com": 1
+      },
+      "requestTypes": {
+        "fetch": 63
+      },
+      "topBlocked": [
+        "pagead2.googlesyndication.com",
+        "adservice.google.com",
+        "pagead2.googleadservices.com",
+        "afs.googlesyndication.com",
+        "stats.g.doubleclick.net",
+        "ad.doubleclick.net",
+        "static.doubleclick.net",
+        "m.doubleclick.net",
+        "mediavisor.doubleclick.net",
+        "ads30.adcolony.com"
+      ],
+      "error": null,
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\Adblock_Test.png"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com",
+      "category": "video",
+      "success": true,
+      "loadTimeMs": 18534,
+      "totalRequests": 17,
+      "blockedRequests": 2,
+      "allowedRequests": 12,
+      "failedRequests": 3,
+      "consoleErrors": [
+        {
+          "message": "Failed to load resource: the server responded with a status of 403 ()",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: the server responded with a status of 400 ()",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: the server responded with a status of 403 ()",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        }
+      ],
+      "blockedDomains": {
+        "googleads.g.doubleclick.net": 1,
+        "static.doubleclick.net": 1
+      },
+      "requestTypes": {
+        "xhr": 1,
+        "script": 1
+      },
+      "topBlocked": [
+        "googleads.g.doubleclick.net",
+        "static.doubleclick.net"
+      ],
+      "error": null,
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\YouTube.png"
+    },
+    {
+      "label": "Reddit",
+      "url": "https://www.reddit.com",
+      "category": "social",
+      "success": true,
+      "loadTimeMs": 819,
+      "totalRequests": 1,
+      "blockedRequests": 0,
+      "allowedRequests": 0,
+      "failedRequests": 1,
+      "consoleErrors": [
+        {
+          "message": "Failed to load resource: the server responded with a status of 403 ()",
+          "source": "console",
+          "line": 0
+        }
+      ],
+      "blockedDomains": {},
+      "requestTypes": {},
+      "topBlocked": [],
+      "error": null,
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\Reddit.png"
+    },
+    {
+      "label": "X (Twitter)",
+      "url": "https://x.com",
+      "category": "social",
+      "success": false,
+      "loadTimeMs": 30001,
+      "totalRequests": 1,
+      "blockedRequests": 0,
+      "allowedRequests": 1,
+      "failedRequests": 0,
+      "consoleErrors": [
+        {
+          "message": "Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'unsafe-inline' https://*.twimg.com https://recaptcha.net/recaptcha/ http://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js https://accounts.google.com/gsi/client https://apis.google.com/js/api.js https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js https://client-api.arkoselabs.com/ https://static.ads-twitter.com https://twitter.com https://www.google-analytics.com https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js https://x.com https://sdn.payments-dev.x.com/assets/loader.min.js https://sdn.payments-staging.x.com/assets/loader.min.js https://sdn.payments-prod.x.com/assets/loader.min.js https://sdn.money-dev.x.com/assets/loader.min.js https://sdn.money-staging.x.com/assets/loader.min.js https://sdn.money.x.com/assets/loader.min.js https://sdk.dv.socure.io/latest/device-risk-sdk.js https://cdn.plaid.com/link/v2/stable/link-initialize.js https://payments-dev.x.com/customer/wasm/xxp-forward-with-sdk.js https://payments-staging.x.com/customer/wasm/xxp-forward-with-sdk.js https://payments-prod.x.com/customer/wasm/xxp-forward-with-sdk.js https://money-dev.x.com/customer/wasm/xxp-forward-with-sdk.js https://money-staging.x.com/customer/wasm/xxp-forward-with-sdk.js https://money.x.com/customer/wasm/xxp-forward-with-sdk.js https://js.stripe.com https://*.js.stripe.com https://cdn.getpinwheel.com/pinwheel-v3.2.1.js https://securepubads.g.doubleclick.net https://www.googletagservices.com https://*.googletagservices.com https://pagead2.googlesyndication.com https://adservice.google.com https://www.googleadservices.com https://ads.google.com https://tpc.googlesyndication.com https://*.tpc.googlesyndication.com https://googleads.g.doubleclick.net https://app.intercom.io https://widget.intercom.io https://js.intercomcdn.com 'wasm-unsafe-eval'  'nonce-ODNiMWMzYjUtYmIxNi00MWU5LTg2ODgtZjIzZmU0NGQ0NzE3''. Note that 'unsafe-inline' is ignored if either a hash or nonce value is present in the source list. The action has been blocked.",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Not signed in with the identity provider.",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "[GSI_LOGGER]: FedCM get() rejects with AbortError: signal is aborted without reason",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Not signed in with the identity provider.",
+          "source": "console",
+          "line": 0
+        }
+      ],
+      "blockedDomains": {},
+      "requestTypes": {},
+      "topBlocked": [],
+      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://x.com/\", waiting until \"networkidle\"\u001b[22m\n",
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\X__Twitter_.png"
+    },
+    {
+      "label": "CNN",
+      "url": "https://www.cnn.com",
+      "category": "news",
+      "success": true,
+      "loadTimeMs": 1679,
+      "totalRequests": 8,
+      "blockedRequests": 6,
+      "allowedRequests": 2,
+      "failedRequests": 0,
+      "consoleErrors": [
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Not signed in with the identity provider.",
+          "source": "console",
+          "line": 0
+        }
+      ],
+      "blockedDomains": {
+        "cdn.optimizely.com": 1,
+        "cdn.ml314.com": 1,
+        "vi.ml314.com": 1,
+        "sb.scorecardresearch.com": 1,
+        "secure.quantserve.com": 1,
+        "securepubads.g.doubleclick.net": 1
+      },
+      "requestTypes": {
+        "script": 6
+      },
+      "topBlocked": [
+        "cdn.optimizely.com",
+        "cdn.ml314.com",
+        "vi.ml314.com",
+        "sb.scorecardresearch.com",
+        "secure.quantserve.com",
+        "securepubads.g.doubleclick.net"
+      ],
+      "error": null,
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\CNN.png"
+    },
+    {
+      "label": "Fandom",
+      "url": "https://www.fandom.com",
+      "category": "entertainment",
+      "success": true,
+      "loadTimeMs": 1516,
+      "totalRequests": 10,
+      "blockedRequests": 6,
+      "allowedRequests": 3,
+      "failedRequests": 1,
+      "consoleErrors": [
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: the server responded with a status of 401 ()",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        }
+      ],
+      "blockedDomains": {
+        "privacyportal-eu.onetrust.com": 1,
+        "google-analytics.com": 2,
+        "g2.gumgum.com": 1,
+        "beacon.wikia-services.com": 2
+      },
+      "requestTypes": {
+        "ping": 1,
+        "script": 1,
+        "other": 1,
+        "fetch": 3
+      },
+      "topBlocked": [
+        "google-analytics.com",
+        "beacon.wikia-services.com",
+        "privacyportal-eu.onetrust.com",
+        "g2.gumgum.com"
+      ],
+      "error": null,
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\Fandom.png"
+    },
+    {
+      "label": "Forbes",
+      "url": "https://www.forbes.com",
+      "category": "news",
+      "success": true,
+      "loadTimeMs": 4085,
+      "totalRequests": 4,
+      "blockedRequests": 4,
+      "allowedRequests": 0,
+      "failedRequests": 0,
+      "consoleErrors": [
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Geolocation fetch error:  TypeError: Failed to fetch\n    at window.fetch.window.fetch (https://js.datadome.co/tags.js:2:34509)\n    at https://i.forbesimg.com/simple-site/dist/js/nextJS-2770ed481dc1ea5e22a9.js:2:220967\n    at 8753 (https://i.forbesimg.com/simple-site/dist/js/nextJS-2770ed481dc1ea5e22a9.js:2:221783)\n    at __webpack_require__ (https://i.forbesimg.com/simple-site/dist/js/nextJS-2770ed481dc1ea5e22a9.js:2:311013)\n    at 19187 (https://i.forbesimg.com/simple-site/dist/js/nextJS-2770ed481dc1ea5e22a9.js:2:190599)\n    at __webpack_require__ (https://i.forbesimg.com/simple-site/dist/js/nextJS-2770ed481dc1ea5e22a9.js:2:311013)\n    at https://i.forbesimg.com/simple-site/dist/js/nextJS-2770ed481dc1ea5e22a9.js:2:312740\n    at https://i.forbesimg.com/simple-site/dist/js/nextJS-2770ed481dc1ea5e22a9.js:2:313069",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "The script resource is behind a redirect, which is disallowed.",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "ServiceWorker registration failed: SecurityError: Failed to register a ServiceWorker for scope ('https://www.forbes.com/') with script ('https://www.forbes.com/service-worker.js'): The script resource is behind a redirect, which is disallowed.",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        }
+      ],
+      "blockedDomains": {
+        "privacyportal.onetrust.com": 1,
+        "geolocation.forbes.com": 1,
+        "pl.connatix.com": 2
+      },
+      "requestTypes": {
+        "ping": 1,
+        "fetch": 3
+      },
+      "topBlocked": [
+        "pl.connatix.com",
+        "privacyportal.onetrust.com",
+        "geolocation.forbes.com"
+      ],
+      "error": null,
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\Forbes.png"
+    },
+    {
+      "label": "NY Times",
+      "url": "https://www.nytimes.com",
+      "category": "news",
+      "success": true,
+      "loadTimeMs": 4665,
+      "totalRequests": 16,
+      "blockedRequests": 12,
+      "allowedRequests": 2,
+      "failedRequests": 2,
+      "consoleErrors": [
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: the server responded with a status of 404 ()",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: the server responded with a status of 404 ()",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Not signed in with the identity provider.",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "et track blocked TypeError: Failed to fetch\n    at window.fetch (https://static01.nytimes.com/newsgraphics/b4bjjE3CEt4O0A/_app.uK1Sc6RCfEckchXcUmwj5qlSLhIl-iOXaC0IGzdUxHc/immutable/chunks/Bb9NUVkD.js:1:1785)\n    at https://www.datadoghq-browser-agent.com/us1/v7/datadog-rum.js:1:8388\n    at target (https://www.datadoghq-browser-agent.com/us1/v7/datadog-rum.js:1:8260)\n    at https://www.datadoghq-browser-agent.com/us1/v7/datadog-rum.js:1:8297\n    at we (https://www.nytimes.com/:507:21293)\n    at he (https://www.nytimes.com/:507:21643)\n    at https://www.nytimes.com/:507:21692",
+          "source": "console",
+          "line": 0
+        }
+      ],
+      "blockedDomains": {
+        "a.et.nytimes.com": 3,
+        "als-svc.nytimes.com": 2,
+        "static.chartbeat.com": 1,
+        "googletagmanager.com": 1,
+        "pagead2.googlesyndication.com": 3,
+        "warp.media.net": 1,
+        "c.amazon-adsystem.com": 1
+      },
+      "requestTypes": {
+        "ping": 2,
+        "xhr": 2,
+        "script": 7,
+        "fetch": 1
+      },
+      "topBlocked": [
+        "a.et.nytimes.com",
+        "pagead2.googlesyndication.com",
+        "als-svc.nytimes.com",
+        "static.chartbeat.com",
+        "googletagmanager.com",
+        "warp.media.net",
+        "c.amazon-adsystem.com"
+      ],
+      "error": null,
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\NY_Times.png"
+    },
+    {
+      "label": "BBC",
+      "url": "https://www.bbc.com",
+      "category": "news",
+      "success": true,
+      "loadTimeMs": 1516,
+      "totalRequests": 3,
+      "blockedRequests": 3,
+      "allowedRequests": 0,
+      "failedRequests": 0,
+      "consoleErrors": [
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "[OPTIMIZELY] - ERROR 2026-07-10T18:03:20.803Z PollingDatafileManager: Error fetching datafile: ",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        },
+        {
+          "message": "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT",
+          "source": "console",
+          "line": 0
+        }
+      ],
+      "blockedDomains": {
+        "cdn.optimizely.com": 2,
+        "static.chartbeat.com": 1
+      },
+      "requestTypes": {
+        "script": 2,
+        "xhr": 1
+      },
+      "topBlocked": [
+        "cdn.optimizely.com",
+        "static.chartbeat.com"
+      ],
+      "error": null,
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\BBC.png"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://www.wikipedia.org",
+      "category": "reference",
+      "success": true,
+      "loadTimeMs": 849,
+      "totalRequests": 0,
+      "blockedRequests": 0,
+      "allowedRequests": 0,
+      "failedRequests": 0,
+      "consoleErrors": [],
+      "blockedDomains": {},
+      "requestTypes": {},
+      "topBlocked": [],
+      "error": null,
+      "screenshotPath": "C:\\Users\\VAJONEZFOGLALT\\Documents\\Atlas\\benchmarks\\screenshots\\Wikipedia.png"
+    }
+  ],
+  "summary": {
+    "totalSites": 10,
+    "successfulSites": 9,
+    "failedSites": 1,
+    "averageLoadTimeMs": 4740,
+    "totalBlockedRequests": 96,
+    "totalAllowedRequests": 86,
+    "totalFailedRequests": 55,
+    "averageBlockedPerSite": 11,
+    "sitesWithErrors": [
+      "X (Twitter)"
+    ],
+    "sitesWithZeroBlocks": [
+      "Reddit",
+      "X (Twitter)",
+      "Wikipedia"
+    ],
+    "topBlockedDomainsOverall": [
+      {
+        "domain": "pagead2.googlesyndication.com",
+        "count": 4
+      },
+      {
+        "domain": "google-analytics.com",
+        "count": 3
+      },
+      {
+        "domain": "cdn.optimizely.com",
+        "count": 3
+      },
+      {
+        "domain": "a.et.nytimes.com",
+        "count": 3
+      },
+      {
+        "domain": "static.doubleclick.net",
+        "count": 2
+      },
+      {
+        "domain": "beacon.wikia-services.com",
+        "count": 2
+      },
+      {
+        "domain": "pl.connatix.com",
+        "count": 2
+      },
+      {
+        "domain": "als-svc.nytimes.com",
+        "count": 2
+      },
+      {
+        "domain": "static.chartbeat.com",
+        "count": 2
+      },
+      {
+        "domain": "adservice.google.com",
+        "count": 1
+      },
+      {
+        "domain": "pagead2.googleadservices.com",
+        "count": 1
+      },
+      {
+        "domain": "afs.googlesyndication.com",
+        "count": 1
+      },
+      {
+        "domain": "stats.g.doubleclick.net",
+        "count": 1
+      },
+      {
+        "domain": "ad.doubleclick.net",
+        "count": 1
+      },
+      {
+        "domain": "m.doubleclick.net",
+        "count": 1
+      },
+      {
+        "domain": "mediavisor.doubleclick.net",
+        "count": 1
+      },
+      {
+        "domain": "ads30.adcolony.com",
+        "count": 1
+      },
+      {
+        "domain": "adc3-launch.adcolony.com",
+        "count": 1
+      },
+      {
+        "domain": "events3alt.adcolony.com",
+        "count": 1
+      },
+      {
+        "domain": "wd.adcolony.com",
+        "count": 1
+      }
+    ]
+  },
+  "regressionFailures": [
+    {
+      "site": "Adblock Test",
+      "metric": "blockedRequests",
+      "previousValue": 0,
+      "currentValue": 63,
+      "threshold": 0.05
+    },
+    {
+      "site": "YouTube",
+      "metric": "blockedRequests",
+      "previousValue": 0,
+      "currentValue": 2,
+      "threshold": 0.05
+    },
+    {
+      "site": "CNN",
+      "metric": "blockedRequests",
+      "previousValue": 0,
+      "currentValue": 6,
+      "threshold": 0.05
+    },
+    {
+      "site": "Fandom",
+      "metric": "blockedRequests",
+      "previousValue": 0,
+      "currentValue": 6,
+      "threshold": 0.05
+    },
+    {
+      "site": "Forbes",
+      "metric": "blockedRequests",
+      "previousValue": 0,
+      "currentValue": 4,
+      "threshold": 0.05
+    },
+    {
+      "site": "NY Times",
+      "metric": "blockedRequests",
+      "previousValue": 0,
+      "currentValue": 12,
+      "threshold": 0.05
+    },
+    {
+      "site": "BBC",
+      "metric": "blockedRequests",
+      "previousValue": 0,
+      "currentValue": 3,
+      "threshold": 0.05
+    }
+  ]
+}

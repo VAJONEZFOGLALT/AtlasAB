@@ -1,0 +1,14 @@
+2026/07/10-20:01:44.427 3eb8 Creating DB C:\Users\VAJONEZFOGLALT\Documents\Atlas\benchmarks\.benchmark-profile\Default\Local Extension Settings\fljblhkgopnkhfihfmbpbbmnfojbpcge since it was missing.
+2026/07/10-20:01:44.448 3eb8 Reusing MANIFEST C:\Users\VAJONEZFOGLALT\Documents\Atlas\benchmarks\.benchmark-profile\Default\Local Extension Settings\fljblhkgopnkhfihfmbpbbmnfojbpcge/MANIFEST-000001
+2026/07/10-20:01:46.562 3eb8 Level-0 table #5: started
+2026/07/10-20:01:46.594 3eb8 Level-0 table #5: 1736413 bytes OK
+2026/07/10-20:01:46.601 3eb8 Delete type=0 #3
+2026/07/10-20:01:48.429 7060 Level-0 table #7: started
+2026/07/10-20:01:48.497 7060 Level-0 table #7: 2910445 bytes OK
+2026/07/10-20:01:48.504 7060 Delete type=0 #4
+2026/07/10-20:01:50.490 7060 Level-0 table #9: started
+2026/07/10-20:01:50.558 7060 Level-0 table #9: 4028146 bytes OK
+2026/07/10-20:01:50.565 7060 Delete type=0 #6
+2026/07/10-20:02:09.700 7060 Level-0 table #11: started
+2026/07/10-20:02:09.775 7060 Level-0 table #11: 4129343 bytes OK
+2026/07/10-20:02:09.786 7060 Delete type=0 #8

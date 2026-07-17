@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlas Alpha Benchmark</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0e0e10; color: #fafafa; padding: 2rem; }
+  h1 { font-size: 1.75rem; font-weight: 700; margin-bottom: 0.5rem; color: #6366f1; }
+  h2 { font-size: 1.25rem; font-weight: 600; margin: 2rem 0 1rem; color: #a1a1aa; }
+  .subtitle { color: #71717a; font-size: 0.875rem; margin-bottom: 2rem; }
+  .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+  .stat-card { background: #161618; border: 1px solid #27272a; border-radius: 12px; padding: 1rem; }
+  .stat-card .value { font-size: 1.75rem; font-weight: 700; color: #fafafa; }
+  .stat-card .label { font-size: 0.75rem; color: #71717a; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.25rem; }
+  .stat-card.accent { border-color: #6366f1; }
+  .stat-card.accent .value { color: #818cf8; }
+  .stat-card.warn { border-color: #f59e0b; }
+  .stat-card.warn .value { color: #f59e0b; }
+  table { width: 100%; border-collapse: collapse; background: #161618; border: 1px solid #27272a; border-radius: 12px; overflow: hidden; }
+  th { text-align: left; padding: 0.75rem 1rem; font-size: 0.75rem; color: #71717a; text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1px solid #27272a; }
+  td { padding: 0.75rem 1rem; font-size: 0.8125rem; border-bottom: 1px solid #1e1e20; }
+  tr:last-child td { border-bottom: none; }
+  tr.fail td { color: #ef4444; }
+  .num { font-family: 'SF Mono', 'Fira Code', monospace; text-align: right; }
+  .good { color: #22c55e; }
+  .warn { color: #f59e0b; }
+  .domain-list { max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .regression-block { background: #1e1e20; border: 1px solid #ef4444; border-radius: 12px; padding: 1rem; margin-bottom: 2rem; }
+  .regression-block h2 { color: #ef4444; margin-top: 0; }
+  .regression-block li { color: #f87171; margin: 0.5rem 0; }
+  .screenshot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; margin-top: 1rem; }
+  .screenshot-card { background: #161618; border: 1px solid #27272a; border-radius: 12px; overflow: hidden; }
+  .screenshot-card img { width: 100%; display: block; }
+  .screenshot-card .screenshot-label { padding: 0.5rem 1rem; font-size: 0.8125rem; color: #a1a1aa; }
+</style>
+</head>
+<body>
+  <h1>Atlas Alpha Benchmark</h1>
+  <p class="subtitle">2026-07-10T18:03:22.839Z · Atlas v0.1.0 · 10 sites</p>
+
+  <div class="regression-block">
+        <h2>⚠ Regression Failures</h2>
+        <p>The following sites show a >5% change in blocked requests:</p>
+        <ul>
+          <li>Adblock Test: 0 → 63 (threshold: 5%)</li>
+<li>YouTube: 0 → 2 (threshold: 5%)</li>
+<li>CNN: 0 → 6 (threshold: 5%)</li>
+<li>Fandom: 0 → 6 (threshold: 5%)</li>
+<li>Forbes: 0 → 4 (threshold: 5%)</li>
+<li>NY Times: 0 → 12 (threshold: 5%)</li>
+<li>BBC: 0 → 3 (threshold: 5%)</li>
+        </ul>
+       </div>
+
+  <div class="summary-grid">
+    <div class="stat-card accent">
+      <div class="value">96</div>
+      <div class="label">Total Blocked</div>
+    </div>
+    <div class="stat-card">
+      <div class="value">11</div>
+      <div class="label">Avg Blocked/Site</div>
+    </div>
+    <div class="stat-card">
+      <div class="value">4740ms</div>
+      <div class="label">Avg Load Time</div>
+    </div>
+    <div class="stat-card warn">
+      <div class="value">9/10</div>
+      <div class="label">Sites Loaded</div>
+    </div>
+    <div class="stat-card">
+      <div class="value">55</div>
+      <div class="label">Failed Requests</div>
+    </div>
+  </div>
+
+  
+  <div style="background: #1e1e20; border: 1px solid #f59e0b; border-radius: 12px; padding: 1rem; margin-bottom: 2rem;">
+    <h2 style="color: #f59e0b; margin-top: 0;">⚠ Sites With Zero Blocked Requests</h2>
+    <p>Reddit, X (Twitter), Wikipedia</p>
+  </div>
+
+  
+  <div style="background: #1e1e20; border: 1px solid #ef4444; border-radius: 12px; padding: 1rem; margin-bottom: 2rem;">
+    <h2 style="color: #ef4444; margin-top: 0;">❌ Failed Sites</h2>
+    <p>X (Twitter)</p>
+  </div>
+
+  <h2>Site Results</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Site</th>
+        <th class="num">Load</th>
+        <th class="num">Blocked</th>
+        <th class="num">Total Req</th>
+        <th class="num">Failed</th>
+        <th class="num">Console Err</th>
+        <th>Top Blocked</th>
+        <th>Error</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+    <tr class="">
+      <td>✅ Adblock Test</td>
+      <td class="num">8997ms</td>
+      <td class="num good">63</td>
+      <td class="num">177</td>
+      <td class="num warn">48</td>
+      <td class="num warn">20</td>
+      <td class="domain-list">pagead2.googlesyndication.com, adservice.google.com, pagead2.googleadservices.com, afs.googlesyndication.com, stats.g.doubleclick.net</td>
+      <td>—</td>
+    </tr>
+
+    <tr class="">
+      <td>✅ YouTube</td>
+      <td class="num">18534ms</td>
+      <td class="num good">2</td>
+      <td class="num">17</td>
+      <td class="num warn">3</td>
+      <td class="num warn">12</td>
+      <td class="domain-list">googleads.g.doubleclick.net, static.doubleclick.net</td>
+      <td>—</td>
+    </tr>
+
+    <tr class="">
+      <td>✅ Reddit</td>
+      <td class="num">819ms</td>
+      <td class="num warn">0</td>
+      <td class="num">1</td>
+      <td class="num warn">1</td>
+      <td class="num warn">1</td>
+      <td class="domain-list">—</td>
+      <td>—</td>
+    </tr>
+
+    <tr class="fail">
+      <td>❌ X (Twitter)</td>
+      <td class="num">30001ms</td>
+      <td class="num warn">0</td>
+      <td class="num">1</td>
+      <td class="num ">0</td>
+      <td class="num warn">5</td>
+      <td class="domain-list">—</td>
+      <td>page.goto: Timeout 30000ms exceeded.
+Call log:
+[2m  - navigating to "https://x.</td>
+    </tr>
+
+    <tr class="">
+      <td>✅ CNN</td>
+      <td class="num">1679ms</td>
+      <td class="num good">6</td>
+      <td class="num">8</td>
+      <td class="num ">0</td>
+      <td class="num warn">9</td>
+      <td class="domain-list">cdn.optimizely.com, cdn.ml314.com, vi.ml314.com, sb.scorecardresearch.com, secure.quantserve.com</td>
+      <td>—</td>
+    </tr>
+
+    <tr class="">
+      <td>✅ Fandom</td>
+      <td class="num">1516ms</td>
+      <td class="num good">6</td>
+      <td class="num">10</td>
+      <td class="num warn">1</td>
+      <td class="num warn">7</td>
+      <td class="domain-list">google-analytics.com, beacon.wikia-services.com, privacyportal-eu.onetrust.com, g2.gumgum.com</td>
+      <td>—</td>
+    </tr>
+
+    <tr class="">
+      <td>✅ Forbes</td>
+      <td class="num">4085ms</td>
+      <td class="num good">4</td>
+      <td class="num">4</td>
+      <td class="num ">0</td>
+      <td class="num warn">7</td>
+      <td class="domain-list">pl.connatix.com, privacyportal.onetrust.com, geolocation.forbes.com</td>
+      <td>—</td>
+    </tr>
+
+    <tr class="">
+      <td>✅ NY Times</td>
+      <td class="num">4665ms</td>
+      <td class="num good">12</td>
+      <td class="num">16</td>
+      <td class="num warn">2</td>
+      <td class="num warn">16</td>
+      <td class="domain-list">a.et.nytimes.com, pagead2.googlesyndication.com, als-svc.nytimes.com, static.chartbeat.com, googletagmanager.com</td>
+      <td>—</td>
+    </tr>
+
+    <tr class="">
+      <td>✅ BBC</td>
+      <td class="num">1516ms</td>
+      <td class="num good">3</td>
+      <td class="num">3</td>
+      <td class="num ">0</td>
+      <td class="num warn">4</td>
+      <td class="domain-list">cdn.optimizely.com, static.chartbeat.com</td>
+      <td>—</td>
+    </tr>
+
+    <tr class="">
+      <td>✅ Wikipedia</td>
+      <td class="num">849ms</td>
+      <td class="num warn">0</td>
+      <td class="num">0</td>
+      <td class="num ">0</td>
+      <td class="num ">0</td>
+      <td class="domain-list">—</td>
+      <td>—</td>
+    </tr>
+    </tbody>
+  </table>
+
+  <h2>Top Blocked Domains (All Sites)</h2>
+  <table>
+    <thead>
+      <tr><th>#</th><th>Domain</th><th class="num">Count</th><th class="num">% of Total</th></tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td class="num">1</td>
+      <td>pagead2.googlesyndication.com</td>
+      <td class="num">4</td>
+      <td class="num">4.2%</td>
+    </tr>
+
+    <tr>
+      <td class="num">2</td>
+      <td>google-analytics.com</td>
+      <td class="num">3</td>
+      <td class="num">3.1%</td>
+    </tr>
+
+    <tr>
+      <td class="num">3</td>
+      <td>cdn.optimizely.com</td>
+      <td class="num">3</td>
+      <td class="num">3.1%</td>
+    </tr>
+
+    <tr>
+      <td class="num">4</td>
+      <td>a.et.nytimes.com</td>
+      <td class="num">3</td>
+      <td class="num">3.1%</td>
+    </tr>
+
+    <tr>
+      <td class="num">5</td>
+      <td>static.doubleclick.net</td>
+      <td class="num">2</td>
+      <td class="num">2.1%</td>
+    </tr>
+
+    <tr>
+      <td class="num">6</td>
+      <td>beacon.wikia-services.com</td>
+      <td class="num">2</td>
+      <td class="num">2.1%</td>
+    </tr>
+
+    <tr>
+      <td class="num">7</td>
+      <td>pl.connatix.com</td>
+      <td class="num">2</td>
+      <td class="num">2.1%</td>
+    </tr>
+
+    <tr>
+      <td class="num">8</td>
+      <td>als-svc.nytimes.com</td>
+      <td class="num">2</td>
+      <td class="num">2.1%</td>
+    </tr>
+
+    <tr>
+      <td class="num">9</td>
+      <td>static.chartbeat.com</td>
+      <td class="num">2</td>
+      <td class="num">2.1%</td>
+    </tr>
+
+    <tr>
+      <td class="num">10</td>
+      <td>adservice.google.com</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">11</td>
+      <td>pagead2.googleadservices.com</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">12</td>
+      <td>afs.googlesyndication.com</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">13</td>
+      <td>stats.g.doubleclick.net</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">14</td>
+      <td>ad.doubleclick.net</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">15</td>
+      <td>m.doubleclick.net</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">16</td>
+      <td>mediavisor.doubleclick.net</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">17</td>
+      <td>ads30.adcolony.com</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">18</td>
+      <td>adc3-launch.adcolony.com</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">19</td>
+      <td>events3alt.adcolony.com</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr>
+
+    <tr>
+      <td class="num">20</td>
+      <td>wd.adcolony.com</td>
+      <td class="num">1</td>
+      <td class="num">1.0%</td>
+    </tr></tbody>
+  </table>
+
+  <h2>Screenshots</h2>
+  <div class="screenshot-grid">
+    <div class="screenshot-card">
+        <img src="..\screenshots\Adblock_Test.png" alt="Adblock Test" loading="lazy" />
+        <div class="screenshot-label">Adblock Test · 8997ms · 63 blocked</div>
+      </div>
+<div class="screenshot-card">
+        <img src="..\screenshots\YouTube.png" alt="YouTube" loading="lazy" />
+        <div class="screenshot-label">YouTube · 18534ms · 2 blocked</div>
+      </div>
+<div class="screenshot-card">
+        <img src="..\screenshots\Reddit.png" alt="Reddit" loading="lazy" />
+        <div class="screenshot-label">Reddit · 819ms · 0 blocked</div>
+      </div>
+<div class="screenshot-card">
+        <img src="..\screenshots\X__Twitter_.png" alt="X (Twitter)" loading="lazy" />
+        <div class="screenshot-label">X (Twitter) · 30001ms · 0 blocked</div>
+      </div>
+<div class="screenshot-card">
+        <img src="..\screenshots\CNN.png" alt="CNN" loading="lazy" />
+        <div class="screenshot-label">CNN · 1679ms · 6 blocked</div>
+      </div>
+<div class="screenshot-card">
+        <img src="..\screenshots\Fandom.png" alt="Fandom" loading="lazy" />
+        <div class="screenshot-label">Fandom · 1516ms · 6 blocked</div>
+      </div>
+<div class="screenshot-card">
+        <img src="..\screenshots\Forbes.png" alt="Forbes" loading="lazy" />
+        <div class="screenshot-label">Forbes · 4085ms · 4 blocked</div>
+      </div>
+<div class="screenshot-card">
+        <img src="..\screenshots\NY_Times.png" alt="NY Times" loading="lazy" />
+        <div class="screenshot-label">NY Times · 4665ms · 12 blocked</div>
+      </div>
+<div class="screenshot-card">
+        <img src="..\screenshots\BBC.png" alt="BBC" loading="lazy" />
+        <div class="screenshot-label">BBC · 1516ms · 3 blocked</div>
+      </div>
+<div class="screenshot-card">
+        <img src="..\screenshots\Wikipedia.png" alt="Wikipedia" loading="lazy" />
+        <div class="screenshot-label">Wikipedia · 849ms · 0 blocked</div>
+      </div>
+  </div>
+</body>
+</html>

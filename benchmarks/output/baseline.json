@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-07-10T17:49:36.454Z",
+  "config": "No extension",
+  "results": [
+    {
+      "label": "Adblock Test",
+      "blocked": 0,
+      "loadTimeMs": 10654,
+      "totalRequests": 129,
+      "errors": 129
+    },
+    {
+      "label": "YouTube",
+      "blocked": 0,
+      "loadTimeMs": 24090,
+      "totalRequests": 7,
+      "errors": 7
+    },
+    {
+      "label": "Reddit",
+      "blocked": 0,
+      "loadTimeMs": 33,
+      "totalRequests": 1,
+      "errors": 1
+    },
+    {
+      "label": "X (Twitter)",
+      "blocked": 0,
+      "loadTimeMs": 184,
+      "totalRequests": 0,
+      "errors": 0
+    },
+    {
+      "label": "CNN",
+      "blocked": 0,
+      "loadTimeMs": 78,
+      "totalRequests": 9,
+      "errors": 9
+    },
+    {
+      "label": "Fandom",
+      "blocked": 0,
+      "loadTimeMs": 105,
+      "totalRequests": 0,
+      "errors": 0
+    },
+    {
+      "label": "Forbes",
+      "blocked": 0,
+      "loadTimeMs": 79,
+      "totalRequests": 0,
+      "errors": 0
+    },
+    {
+      "label": "NY Times",
+      "blocked": 0,
+      "loadTimeMs": 230,
+      "totalRequests": 0,
+      "errors": 0
+    },
+    {
+      "label": "BBC",
+      "blocked": 0,
+      "loadTimeMs": 80,
+      "totalRequests": 0,
+      "errors": 0
+    },
+    {
+      "label": "Wikipedia",
+      "blocked": 0,
+      "loadTimeMs": 121,
+      "totalRequests": 0,
+      "errors": 0
+    }
+  ]
+}

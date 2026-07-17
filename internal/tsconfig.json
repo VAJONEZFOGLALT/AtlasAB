@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "../packages/core" },
+    { "path": "../packages/shared" },
+    { "path": "../packages/theme" },
+    { "path": "../packages/storage" },
+    { "path": "../packages/messaging" },
+    { "path": "../packages/ui" },
+    { "path": "../packages/engine" },
+    { "path": "../packages/extension" }
+  ]
+}

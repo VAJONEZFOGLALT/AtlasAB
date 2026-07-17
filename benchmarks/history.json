@@ -1,0 +1,32 @@
+{
+  "Adblock Test": {
+    "blockedRequests": 63
+  },
+  "YouTube": {
+    "blockedRequests": 2
+  },
+  "Reddit": {
+    "blockedRequests": 0
+  },
+  "X (Twitter)": {
+    "blockedRequests": 0
+  },
+  "CNN": {
+    "blockedRequests": 6
+  },
+  "Fandom": {
+    "blockedRequests": 6
+  },
+  "Forbes": {
+    "blockedRequests": 4
+  },
+  "NY Times": {
+    "blockedRequests": 12
+  },
+  "BBC": {
+    "blockedRequests": 3
+  },
+  "Wikipedia": {
+    "blockedRequests": 0
+  }
+}
